@@ -74,6 +74,8 @@ public class HintSystem : MonoBehaviour
         }
 
         hintText.text = hints[index];
+
+        Debug.Log("hint set to index: " + index);
         if (index != RespawnManager.Instance.currentIndex)
         {
             RespawnManager.Instance.respawnCounter = 0;
@@ -84,7 +86,7 @@ public class HintSystem : MonoBehaviour
 
     public void CheckHintDisplay(int count)
     {
-        if (count > 4)
+        if (count > 3)
         {
             button.SetActive(true);
         }

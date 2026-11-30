@@ -36,6 +36,7 @@ namespace Cainos.PixelArtTopDown_Basic
             if (RespawnManager.Instance != null)
             {
                 transform.position = RespawnManager.Instance.RespawnPosition;
+                HintSystem.Instance.SetHint(transform.position);
 
                 if (Camera.main != null)
                 {

@@ -44,7 +44,6 @@ public class BaseInteractable : MonoBehaviour, IInteractable
 
     public void HideInteractionPrompt()
     {
-        Debug.Log("Hide prompt");
         isShowingText = false; // Reset flag
         interactText.text = "";
         interactionPrompt.SetActive(false);
@@ -65,7 +64,6 @@ public class BaseInteractable : MonoBehaviour, IInteractable
 
     public void ShowInteractionText()
     {
-        Debug.Log("show interaction text");
         isShowingText = true;
         interactionPrompt.SetActive(false);
         interactText.text = GetInteractionPrompt();

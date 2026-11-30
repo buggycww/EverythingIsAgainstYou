@@ -1,7 +1,9 @@
+using Cainos.PixelArtTopDown_Basic;
 using UnityEngine;
 
 public class PlayerInteraction : MonoBehaviour
 {
+    [SerializeField] private PlayerController controller;
     [SerializeField] private float interactionRange = 2f;
     [SerializeField] private LayerMask interactableLayer;
     [SerializeField] private Color gizmoColor = Color.green;
@@ -10,6 +12,16 @@ public class PlayerInteraction : MonoBehaviour
 
     private void Update()
     {
+        if (controller.isDead)
+        {
+            if (currentTarget != null)
+            {
+                currentTarget.HideInteractionPrompt();
+                currentTarget = null;
+            }
+            return;
+        }
+
         var newInteractable = FindInteractable();
 
         if (newInteractable != null)

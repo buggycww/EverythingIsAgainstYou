@@ -18419,7 +18419,7 @@ MonoBehaviour:
     clip: {fileID: 8300000, guid: 33a85d9f9999daa45826f400d51f1195, type: 3}
     volume: 0.2
     pitch: 1
-    loop: 0
+    loop: 1
     playOnAwake: 0
   sfxClips:
   - name: Die

@@ -96,6 +96,11 @@ public class Guard : NPC
         targetPosition = new Vector2(escapePosition.position.x, escapePosition.position.y);
     }
 
+    public override bool IsInteractable()
+    {
+        return !isDead && !isRunning;
+    }
+
     public override void Die()
     {
         isDead = true;

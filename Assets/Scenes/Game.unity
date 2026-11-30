@@ -890,7 +890,7 @@ PrefabInstance:
     - target: {fileID: 7947911505737750450, guid: 8fd7cba4384381e4aad6dc90158fc9d5,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7947911505737750455, guid: 8fd7cba4384381e4aad6dc90158fc9d5,
         type: 3}
@@ -41192,7 +41192,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Try moving behind the Trader. Maybe you can do something sneaky.
+  m_text: Try leading the flower to kill the guard. Two birds with one stone!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2b55b9ab8dcaee94b96ac7e4002cd79e, type: 2}
   m_sharedMaterial: {fileID: 5375945561247992438, guid: 2b55b9ab8dcaee94b96ac7e4002cd79e,
@@ -41780,7 +41780,7 @@ PrefabInstance:
     - target: {fileID: 2055102311959635368, guid: 39562e88b536753438a3153c5fbdf7b8,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 2055102311959635369, guid: 39562e88b536753438a3153c5fbdf7b8,
         type: 3}
@@ -49914,7 +49914,7 @@ PrefabInstance:
     - target: {fileID: 2444991506894079395, guid: 9e7797bb065982d4497d030f065d6e2f,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 2444991506894079395, guid: 9e7797bb065982d4497d030f065d6e2f,
         type: 3}
@@ -58435,7 +58435,7 @@ PrefabInstance:
     - target: {fileID: 7947911505737750450, guid: 8fd7cba4384381e4aad6dc90158fc9d5,
         type: 3}
       propertyPath: m_SortingOrder
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7947911505737750455, guid: 8fd7cba4384381e4aad6dc90158fc9d5,
         type: 3}
@@ -60271,6 +60271,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 579383dd0029d5646add97747f2cc37b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteraction
+  controller: {fileID: 5628018140177750898}
   interactionRange: 2
   interactableLayer:
     serializedVersion: 2

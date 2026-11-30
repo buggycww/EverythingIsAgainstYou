@@ -15,6 +15,17 @@ public class MainMenu : MonoBehaviour
 
     public void Quit()
     {
+#if UNITY_WEBGL && !UNITY_EDITOR
+    Application.ExternalEval(@"
+        (function() {
+            window.close();
+            if (!window.closed) {
+                window.location.reload();
+            }
+        })();
+    ");
+#else
         Application.Quit();
+#endif
     }
 }
