@@ -2,6 +2,9 @@
 
 A simple 2D game where everything is out to get you. Be warned.
 
+[<img src="https://img.youtube.com/vi/HLDqkw1A-_E/maxresdefault.jpg" width="100%" alt="Watch the 2D Game Demo">](https://www.youtube.com/watch?v=HLDqkw1A-_E)
+[Watch the gameplay](https://www.youtube.com/watch?v=HLDqkw1A-_E)
+
 ## Overview
 
 A 2D survival game made in Unity for Brackeys Game Jam 2026.2. The jam theme was "Trust No One." Accordingly, everything in the game poses a threat to you, the player, an adventurer who arrived in what appears to be an abandoned ruin. Unexpected hazards come from the environment, objects, and enemies intending to block your path or kill you.
